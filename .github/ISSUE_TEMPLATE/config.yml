@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contributing guide
+    url: https://github.com/mohmad-dev/arabic-dev-wall/blob/main/CONTRIBUTING.md
+    about: How to add your card with one JSON file.
