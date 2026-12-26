@@ -1,0 +1,9 @@
+{
+  "name": "Mohamed Ahmed",
+  "username": "mohmad-dev",
+  "country": "Egypt",
+  "role": "Maintainer",
+  "stack": ["JavaScript", "Node.js"],
+  "quote": "Every Arab developer deserves a card on the wall.",
+  "links": { "github": "https://github.com/mohmad-dev" }
+}
