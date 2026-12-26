@@ -1,0 +1,3 @@
+export const ARAB_COUNTRIES=['Algeria','Bahrain','Comoros','Djibouti','Egypt','Iraq','Jordan','Kuwait','Lebanon','Libya','Mauritania','Morocco','Oman','Palestine','Qatar','Saudi Arabia','Somalia','Sudan','Syria','Tunisia','United Arab Emirates','Yemen'];
+export function isArabCountry(country){return ARAB_COUNTRIES.includes(String(country).trim());}
+export function countryFlag(country){try{const code=new Intl.DisplayNames(['en'],{type:'region'});for(const c of['DZ','BH','KM','DJ','EG','IQ','JO','KW','LB','LY','MR','MA','OM','PS','QA','SA','SO','SD','SY','TN','AE','YE'])if(code.of(c)===country)return String.fromCodePoint(...[...c].map(ch=>0x1F1E6+ch.charCodeAt(0)-65));}catch{}return '';}
