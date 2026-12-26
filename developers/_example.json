@@ -1,0 +1,10 @@
+{
+  "name": "Your Name",
+  "username": "your-github-username",
+  "country": "Egypt",
+  "city": "Cairo",
+  "role": "Frontend Developer",
+  "stack": ["TypeScript", "React"],
+  "quote": "One short line about you, max 120 characters.",
+  "links": { "github": "https://github.com/your-github-username" }
+}
