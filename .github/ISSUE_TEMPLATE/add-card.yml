@@ -1,0 +1,12 @@
+name: Help adding my card
+description: Get help adding your developer card to the wall
+title: "[Card help]: "
+labels: ["help wanted"]
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: What do you need?
+      description: Cards are for Arab developers; contributors worldwide are welcome. Please do not post private data. See CONTRIBUTING.md and developers/_example.json.
+    validations:
+      required: true
