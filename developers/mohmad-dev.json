@@ -1,9 +1,9 @@
 {
   "name": "Mohamed Ahmed",
-  "username": "mohmad-dev",
   "country": "Egypt",
-  "role": "Maintainer",
-  "stack": ["JavaScript", "Node.js"],
-  "quote": "Every Arab developer deserves a card on the wall.",
-  "links": { "github": "https://github.com/mohmad-dev" }
+  "stack": ["Laravel", "Node.js", "TypeScript", "Next.js"],
+  "github": "mohmad-dev",
+  "portfolio": "https://mohmad-dev.github.io/arabic-dev-wall/",
+  "tagline": "I build tools for Arab developers — and this wall.",
+  "lookingForWork": true
 }
