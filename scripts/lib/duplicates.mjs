@@ -1,0 +1,2 @@
+export function findDuplicateUsernames(profiles){const seen=new Set();const dupes=[];for(const p of profiles){const key=String(p.github??'').toLowerCase();if(!key)continue;if(seen.has(key))dupes.push(p.github);else seen.add(key);}return dupes;}
+export function duplicateNames(profiles){const seen=new Map();for(const p of profiles){const key=String(p.name??'').trim().toLowerCase();if(key)seen.set(key,(seen.get(key)??0)+1);}return[...seen].filter(([,n])=>n>1).map(([name])=>name);}
