@@ -54,6 +54,7 @@
 
 ## Rules — القواعد
 
+- Cards are for **Arab developers**, wherever in the world you live. Everyone, from any country, is welcome to help improve the wall itself (design, filters, translations).
 - One file per person, named exactly after your GitHub username.
 - Only edit your own file.
 - Real people only — no fake profiles, no ads.
